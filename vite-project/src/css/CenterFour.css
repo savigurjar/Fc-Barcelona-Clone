@@ -1,0 +1,101 @@
+.card-container {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.match-card {
+    width: 470px;
+    height: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.card-header {
+    padding: 16px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+.card-header.red {
+    background-color: #d32f2f;
+    /* Barça red */
+}
+
+.card-header.blue {
+    background-color: #0d47a1;
+    /* Champions League blue */
+}
+
+.team-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  gap: 80px;
+  margin-top: 30px;
+}
+
+.team-logos img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.team-logos .lg {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.card-body {
+    padding: 16px;
+    text-align: center;
+}
+
+.card-body .date {
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.card-body .competition {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 16px;
+}
+
+.match-link {
+    display: block;
+    margin-bottom: 17px;
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.match-link:hover {
+    text-decoration: underline;
+}
+
+.ticket-btn {
+    background: #ffca28;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.ticket-btn:hover {
+    background: #fbc02d;
+}
