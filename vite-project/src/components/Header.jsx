@@ -1,48 +1,45 @@
+import { Link } from "react-router";
+import { useSelector } from "react-redux";
+import "../css/Header.css";
+import user from "../assets/user.png";
+import fclogo from "../assets/fclogo.jpeg";
 
-import "../css/Header.css"
-import user from "../assets/user.png"
-import fclogo from "../assets/fclogo.jpeg"
 function Header() {
+    const { count } = useSelector((state) => state.slice1);
+
     return (
-        <>
-
-
-
-            <header id="header">
-
-                <div className="first">
-                    <h1>Football Club Barcelona</h1>
+        <header id="header">
+            <div className="first">
+                <h1>Football Club Barcelona</h1>
                 <div className="user-login">
                     <img src={user} alt="User Icon" />
-                    <p>Login</p>
+                    <Link to="/login">Login</Link>
                 </div>
-                </div>
+            </div>
 
-                <div className="second">
-                    <nav className="main-nav">
-                    <img src={fclogo}/>
+            <div className="second">
+                <nav className="main-nav">
+                    <Link to="/">
+                        <img src={fclogo} alt="FC Barcelona Logo" />
+                    </Link>
                     <ul>
-                        <li>First TEAM</li>
-                        <li>CLUB</li>
-                        <li>ESPAI BARCA</li>
-                        <li>BARCA TEAMS</li>
+                        <li><Link to="/first-team">First Team</Link></li>
+                        <li><Link to="/club">Club</Link></li>
+                        <li><Link to="/espai-barca">Espai Barca</Link></li>
+                        <li><Link to="/barca-teams">Barca Teams</Link></li>
                     </ul>
                 </nav>
 
                 <nav className="secondary-nav">
                     <ul>
-                        <li>Shop</li>
-                        <li>Tickets</li>
+                        <li><Link to="/shop">Shop</Link></li>
+                        <li><Link to="/tickets">Tickets</Link></li>
+                        <li><Link to="/cart">Cart ({count})</Link></li>
                     </ul>
                 </nav>
-                </div>
-            </header>
-
-
-
-
-
-        </>
-    )
+            </div>
+        </header>
+    );
 }
+
 export default Header;
